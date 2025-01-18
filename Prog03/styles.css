@@ -1,0 +1,97 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styles */
+header {
+    background: #222;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content Styles */
+main {
+    padding: 20px;
+}
+
+.image-grid-item img {
+    width: 100%; /* Maintain responsiveness within the container */
+    max-width: 500px; /* Set a fixed maximum width */
+    height: 300px; /* Set a fixed height */
+    object-fit: cover; /* Ensures the image is cropped proportionally */
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.image-grid-item img:hover {
+    transform: scale(1.2); /* Scale the image by 1.2 times its size */
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.3); /* Enhance shadow for hover effect */
+}
+
+.about-images {
+    display: flex; /* Arrange images in a row */
+    gap: 20px; /* Add spacing between images */
+    justify-content: center; /* Center the images */
+    margin-top: 20px;
+}
+
+.about-images div {
+    text-align: center; /* Center captions below images */
+}
+
+.about-images img {
+    width: 500px; /* Set a fixed width for the images */
+    height: 300px; /* Set a fixed height for the images */
+    object-fit: cover; /* Ensure images are cropped to fit dimensions */
+    border-radius: 10px; /* Optional: Add rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Optional: Add a shadow */
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+aside {
+    background: #ddd;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Footer Styles */
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}

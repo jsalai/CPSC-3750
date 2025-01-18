@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Severance - Characters</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Styles for the image grid */
+        .image-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .image-grid-item {
+            width: calc(50% - 20px); /* Adjust for two items per row */
+            text-align: center;
+        }
+
+        .image-grid-item img {
+            width: 100%; /* Make images responsive */
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .image-grid-item p {
+            margin-top: 10px;
+            font-size: 1rem;
+            color: #333;
+        }
+
+        @media (max-width: 600px) {
+            .image-grid-item {
+                width: 100%; /* Stack images vertically on small screens */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meet the Team!</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="characters.html">Characters</a></li>
+                <li><a href="themes.html">Themes</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2 style="text-align: center;">The Macrodata Refinement Department</h2>
+        </section>
+        <section>
+            <div class="image-grid">
+                <div class="image-grid-item">
+                    <img src="mark.jpg" alt="Mark Scout">
+                    <p>Mark Scout: The reluctant leader trying to uncover the truth.</p>
+                </div>
+                <div class="image-grid-item">
+                    <img src="helly.jpg" alt="Helly Riggs">
+                    <p>Helly Riggs: The rebellious new recruit questioning Lumon's ethics.</p>
+                </div>
+                <div class="image-grid-item">
+                    <img src="irving.webp" alt="Irving Bailiff">
+                    <p>Irving Bailiff: A loyal employee with deep connections to Lumon.</p>
+                </div>
+                <div class="image-grid-item">
+                    <img src="dylan.webp" alt="Dylan George">
+                    <p>Dylan George: The detail-oriented worker who values company perks.</p>
+                </div>
+            </div>            
+        </section>
+        <aside>
+            <h3>Other Key Characters</h3>
+            <ul>
+                <li>Seth Milchick</li>
+                <li>Harmony Cobel</li>
+            </ul>
+        </aside>
+    </main>
+    <footer>
+        <p>© 2025 Severance Fan Page</p>
+    </footer>
+</body>
+</html>
