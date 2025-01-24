@@ -1,0 +1,100 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F5F5;
+}
+
+header {
+    background-color: #F66733; /* Clemson Orange */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 5px solid #522D80; /* Clemson Regalia */
+}
+
+header img {
+    max-width: 100px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #522D80; /* Clemson Regalia */
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Wrapper Layout */
+#wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+    gap: 20px;
+}
+
+/* Content Area */
+#content_area {
+    flex: 2;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #CCCCCC;
+    border-radius: 5px;
+}
+
+/* Left Sidebar */
+#left_side {
+    flex: 1;
+    background-color: #F66733; /* Clemson Orange */
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#left_side ul {
+    list-style: none;
+    padding: 0;
+}
+
+#left_side li {
+    margin-bottom: 10px;
+}
+
+#left_side li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#left_side li a:hover {
+    text-decoration: underline;
+}
+
+/* Right Sidebar */
+#right_side {
+    flex: 1;
+    background-color: #522D80; /* Clemson Regalia */
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #wrapper {
+        flex-direction: column;
+    }
+
+    #content_area,
+    #left_side,
+    #right_side {
+        margin: 0;
+        width: 100%;
+    }
+}
