@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event-Driven Programming Exploration</title>
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      transition: background-color 0.3s ease;
+    }
+
+    .navbar {
+      background-color: #333;
+      overflow: hidden;
+    }
+    .navbar a {
+      float: left;
+      display: block;
+      color: #f2f2f2;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+    .navbar a:hover {
+      background-color: #ddd;
+      color: black;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .button {
+      background-color: black;
+      color: white;
+      padding: 15px 32px;
+      margin: 10px;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    .button:hover {
+      background-color: white;
+      color: black;
+    }
+
+    @media (max-width: 600px) {
+      .button {
+        width: 80%;
+        font-size: 18px;
+      }
+      .navbar a {
+        float: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('../navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar').innerHTML = data;
+                });
+        });
+    </script>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <a href="#color-buttons">Color Buttons</a>
+    <a href="#counters">Counters</a>
+    <a href="#instructions">Instructions</a>
+  </div>
+
+  <div class="container" id="color-buttons">
+    <h1>Event-Driven Programming Exploration</h1>
+    <button class="button" id="redButton">RED</button>
+    <button class="button" id="greenButton">GREEN</button>
+    <button class="button" id="blueButton">BLUE</button>
+  </div>
+
+  <div class="container" id="counters">
+    <h2>Background Color Change Counters</h2>
+    <p id="redCountDisplay">RED count: 0</p>
+    <p id="greenCountDisplay">GREEN count: 0</p>
+    <p id="blueCountDisplay">BLUE count: 0</p>
+
+    <h2>Hover Counters</h2>
+    <p id="redHoverCount">RED hover count: 0</p>
+    <p id="greenHoverCount">GREEN hover count: 0</p>
+    <p id="blueHoverCount">BLUE hover count: 0</p>
+  </div>
+
+  <div class="container" id="instructions">
+    <h2>Instructions</h2>
+    <p>
+      Click on any button to change the background color of the page and update its click counter.
+      Hover over a button to see the hover effect (which reverses the button’s colors) and update the hover counter.
+    </p>
+  </div>
+
+  <script>
+    // Initialize click counters for each color
+    let redClickCount = 0, greenClickCount = 0, blueClickCount = 0;
+
+    // Initialize hover counters for each button
+    let redHoverCount = 0, greenHoverCount = 0, blueHoverCount = 0;
+
+    // Get references to buttons
+    const redButton = document.getElementById('redButton');
+    const greenButton = document.getElementById('greenButton');
+    const blueButton = document.getElementById('blueButton');
+
+    const redCountDisplay = document.getElementById('redCountDisplay');
+    const greenCountDisplay = document.getElementById('greenCountDisplay');
+    const blueCountDisplay = document.getElementById('blueCountDisplay');
+
+    const redHoverDisplay = document.getElementById('redHoverCount');
+    const greenHoverDisplay = document.getElementById('greenHoverCount');
+    const blueHoverDisplay = document.getElementById('blueHoverCount');
+
+    // Change the backgroundcolor and update the corresponding counter.
+    function changeBackground(color) {
+      document.body.style.backgroundColor = color;
+      if (color === 'red') {
+        redClickCount++;
+        redCountDisplay.textContent = "RED count: " + redClickCount;
+      } else if (color === 'green') {
+        greenClickCount++;
+        greenCountDisplay.textContent = "GREEN count: " + greenClickCount;
+      } else if (color === 'blue') {
+        blueClickCount++;
+        blueCountDisplay.textContent = "BLUE count: " + blueClickCount;
+      }
+    }
+
+    // Add click event listeners for each button
+    redButton.addEventListener('click', function() {
+      changeBackground('red');
+    });
+    greenButton.addEventListener('click', function() {
+      changeBackground('green');
+    });
+    blueButton.addEventListener('click', function() {
+      changeBackground('blue');
+    });
+
+    //Increment and update the hover counter for a given button
+    function addHoverListener(button, colorName) {
+      button.addEventListener('mouseenter', function() {
+        if (colorName === 'red') {
+          redHoverCount++;
+          redHoverDisplay.textContent = "RED hover count: " + redHoverCount;
+        } else if (colorName === 'green') {
+          greenHoverCount++;
+          greenHoverDisplay.textContent = "GREEN hover count: " + greenHoverCount;
+        } else if (colorName === 'blue') {
+          blueHoverCount++;
+          blueHoverDisplay.textContent = "BLUE hover count: " + blueHoverCount;
+        }
+      });
+    }
+
+    // Add hover listeners to buttons
+    addHoverListener(redButton, 'red');
+    addHoverListener(greenButton, 'green');
+    addHoverListener(blueButton, 'blue');
+  </script>
+</body>
+</html>
