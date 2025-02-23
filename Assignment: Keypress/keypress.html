@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyPress Event Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            transition: background-color 0.5s, color 0.5s;
+        }
+        #info {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('../navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar').innerHTML = data;
+                });
+        });
+    </script>
+    
+    <h1>Interactive KeyPress Event Demo</h1>
+    <p>Press any key to see its effect.</p>
+    <p>Press "R" for Red, "G" for Green, "B" for Blue.</p>
+    <p>Vowels will automatically convert to uppercase.</p>
+    
+    <p id="info">Key pressed: None</p>
+
+    <script>
+        document.addEventListener("keypress", function(event) {
+            let key = event.key;
+            let info = document.getElementById("info");
+
+            if ("aeiou".includes(key)) {
+                event.preventDefault(); 
+                key = key.toUpperCase();
+            }
+
+            // Update displayed key
+            info.textContent = `Key pressed: ${key}`;
+
+            // Change background color based on key press
+            switch (key.toLowerCase()) {
+                case 'r':
+                    document.body.style.backgroundColor = "red";
+                    document.body.style.color = "white";
+                    break;
+                case 'g':
+                    document.body.style.backgroundColor = "green";
+                    document.body.style.color = "white";
+                    break;
+                case 'b':
+                    document.body.style.backgroundColor = "blue";
+                    document.body.style.color = "white";
+                    break;
+                default:
+                    document.body.style.backgroundColor = "white";
+                    document.body.style.color = "black";
+                    break;
+            }
+        });
+    </script>
+</body>
+</html>
