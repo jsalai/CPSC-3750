@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 0;
+  background-color: #f4f4f9;
+  color: #333;
+}
+h1, h2, h3 {
+  color: #444;
+}
+#controls {
+  margin-bottom: 20px;
+}
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0056b3;
+}
+#playlist {
+  list-style-type: none;
+  padding: 0;
+}
+#playlist li {
+  margin: 10px 0;
+}
+#playlist button {
+  background-color: #28a745;
+}
+#playlist button:hover {
+  background-color: #218838;
+}
