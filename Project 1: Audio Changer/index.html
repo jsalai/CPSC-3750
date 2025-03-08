@@ -1,27 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Audio Changer</title>
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Changer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <h1>Audio Changer</h1>
-  <h2 id="filename">Now Playing: audio.mp3</h2>
-  <audio id="audio" src="audio.mp3"></audio>
-  <div id="controls">
-    <button onclick="togglePlayPause()">Play/Pause</button>
-    <button onclick="rewind()">Rewind 5s</button>
-    <button onclick="forward()">Forward 5s</button>
-    <button onclick="addTitle()">Add Title</button>
-    <button onclick="removeTitle()">Remove Title</button>
-  </div>
-  <p id="current-time">Current Time: 0.00</p>
-  <h3>Playlist</h3>
-  <ul id="playlist">
-    <!-- Playlist items will be dynamically added here -->
-  </ul>
-  <script src="script.js"></script>
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('../navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar').innerHTML = data;
+                });
+        });
+    </script>
+    
+    <h1>Audio Changer</h1>
+    <h2 id="filename">Now Playing: audio.mp3</h2>
+    <audio id="audio" src="audio.mp3"></audio>
+    <div id="controls">
+        <button onclick="togglePlayPause()">Play/Pause</button>
+        <button onclick="rewind()">Rewind 5s</button>
+        <button onclick="forward()">Forward 5s</button>
+        <button onclick="addTitle()">Add Title</button>
+        <button onclick="removeTitle()">Remove Title</button>
+    </div>
+    <p id="current-time">Current Time: 0.00</p>
+    <h3>Playlist</h3>
+    <ul id="playlist">
+        <!-- Playlist items will be dynamically added here -->
+    </ul>
+    <script src="script.js"></script>
 </body>
 </html>
