@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  //background-color: #f4f4f9;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#group-members {
+  margin-bottom: 20px;
+}
+
+#gallows img {
+  width: 200px;
+  height: auto;
+  margin: 20px 0;
+}
+
+#word-display {
+  font-size: 2em;
+  letter-spacing: 10px;
+  margin: 20px 0;
+}
+
+#letter-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+#letter-grid button {
+  padding: 10px;
+  font-size: 1.2em;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#letter-grid button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#message {
+  font-size: 1.2em;
+  color: #d9534f;
+  margin: 20px 0;
+}
+
+#restart-button {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#restart-button:hover {
+  background-color: #218838;
+}
