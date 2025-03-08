@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman - A Version</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('../navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar').innerHTML = data;
+                });
+        });
+    </script>
+    
+    <h1>Hangman Game</h1>
+
+    <!-- Cheat Mode -->
+    <label>
+        <input type="checkbox" id="cheat-mode"> Cheat Mode
+    </label>
+
+    <!-- Gallows Display -->
+    <div id="gallows">
+        <img id="gallows-image" src="gallows0.png" alt="Gallows">
+    </div>
+
+    <!-- Word Display -->
+    <div id="word-display"></div>
+
+    <!-- Letter Grid -->
+    <div id="letter-grid"></div>
+
+    <!-- Game Messages -->
+    <p id="message"></p>
+
+    <!-- Restart Button -->
+    <button id="restart-button">Restart Game</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
