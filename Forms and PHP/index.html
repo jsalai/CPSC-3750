@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Questions Form</title>
+    <script src = "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <div id="navbar"></div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            fetch('../navbar.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('navbar').innerHTML = data;
+                });
+        });
+    </script>
+    
+    <h2>Personal Questions</h2>
+    <form id="dataForm" action="save_data.php" method="post">
+        Full Name: <input type="text" name="fullname" id="fullname"><br>
+        Email: <input type="email" name="email" id="email"><br>
+        Age: <input type="number" name="age" id="age"><br>
+        Favorite Color: <input type="text" name="favorite_color" id="favorite_color"><br>
+        Hobbies: <input type="text" name="hobbies" id="hobbies"><br>
+        Birthplace: <input type="text" name="birthplace" id="birthplace"><br>
+        Current City: <input type="text" name="current_city" id="current_city"><br>
+        Occupation: <input type="text" name="occupation" id="occupation"><br>
+        Favorite Book: <input type="text" name="favorite_book" id="favorite_book"><br>
+        Dream Vacation: <input type="text" name="dream_vacation" id="dream_vacation"><br>
+        <input type="submit" value="Save Data">
+    </form>
+    <button onclick="getData();">Get Data</button>
+    <button onclick="clearForm();">Clear Form</button>
+
+    <script>
+        function getData() {
+            $.ajax({
+                url: 'get_data.php',
+                type: 'GET',
+                success: function(response) {
+                    $('#fullname').val(response.fullname);
+                    $('#email').val(response.email);
+                    $('#age').val(response.age);
+                    $('#favorite_color').val(response.favorite_color);
+                    $('#hobbies').val(response.hobbies);
+                    $('#birthplace').val(response.birthplace);
+                    $('#current_city').val(response.current_city);
+                    $('#occupation').val(response.occupation);
+                    $('#favorite_book').val( response.favorite_book);
+                    $('#dream_vacation').val(response.dream_vacation);
+                }
+            });
+        }
+
+        function clearForm() {
+            $('#dataForm')[0].reset();
+        }
+    </script>
+</body>
+</html>
