@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Team Project Proposal – CPSC 3750</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Team Project Proposal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.php">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>Chosen Base App</h2>
+      <p>
+        I have selected the <strong>Online Store (Chapter 20)</strong> from the textbook. The base application includes a basic product listing and shopping interface. I plan to build upon this foundation with extensive enhancements to create a full-featured e-commerce platform.
+      </p>
+    </section>
+
+    <section>
+      <h2>Project Overview</h2>
+      <p>
+        My enhanced storefront app will provide a complete e-commerce experience. Users will be able to browse products, add items to a persistent shopping cart via PHP sessions, and complete orders through a secure checkout process. Additionally, users can manage their accounts to view past orders and update preferences, while administrators will have access to a dedicated product management dashboard.
+      </p>
+    </section>
+
+    <section>
+      <h2>Proposed Enhancements</h2>
+      <ul>
+        <li><strong>Shopping Cart with Session Tracking:</strong>
+          <ul>
+            <li>Add or remove items with the cart persisting via PHP sessions.</li>
+            <li>The cart page displays items, quantity, and subtotals.</li>
+          </ul>
+        </li>
+        <li><strong>User Accounts and Login System:</strong>
+          <ul>
+            <li>Create secure user accounts with hashed passwords to save order history and manage preferences.</li>
+            <li>Option for admin-level access to manage product listings.</li>
+          </ul>
+        </li>
+        <li><strong>Order Checkout Process:</strong>
+          <ul>
+            <li>Review cart items, enter shipping information, and place an order.</li>
+            <li>Store order details in a MySQL database and optionally send a confirmation email.</li>
+          </ul>
+        </li>
+        <li><strong>Product Management Dashboard (Admin Only):</strong>
+          <ul>
+            <li>Add, edit, or remove products and categories through an admin interface.</li>
+            <li>Include file upload capabilities for product images and detailed product descriptions.</li>
+          </ul>
+        </li>
+        <li><strong>AJAX Filtering and Sorting:</strong>
+          <ul>
+            <li>Use dynamic filtering of products by price, rating, and availability without page refreshes.</li>
+            <li>Enable sorting of product listings for enhanced user navigation.</li>
+          </ul>
+        </li>
+        <li><strong>Product Reviews and Ratings:</strong>
+          <ul>
+            <li>Allow users to submit reviews and star ratings on products.</li>
+            <li>Display overall average ratings on product pages.</li>
+          </ul>
+        </li>
+        <li><strong>Responsive Product Grid and UX Overhaul:</strong>
+          <ul>
+            <li>Implement a modern, responsive layout using CSS Grid or Flexbox.</li>
+            <li>Add hover effects, image zooms, and modal previews for enhanced interactivity.</li>
+          </ul>
+        </li>
+        <li><strong>Product Search Bar with Auto-Suggest:</strong>
+          <ul>
+            <li>Implement live search suggestions via AJAX as users type product names.</li>
+            <li>Clicking a suggestion loads the corresponding product page.</li>
+          </ul>
+        </li>
+        <li><strong>Discount Codes or Dynamic Pricing:</strong>
+          <ul>
+            <li>Allow users to enter discount codes at checkout that adjust the order total.</li>
+            <li>Track discount usage in the database.</li>
+          </ul>
+        </li>
+        <li><strong>Inventory Tracking and Stock Alerts:</strong>
+          <ul>
+            <li>Add quantity tracking to products and display stock levels or an “Out of Stock” label.</li>
+            <li>Prevent orders from being placed when items are out of stock.</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Division of Labor</h2>
+      <ul>
+        <li><strong>Janani Salai:</strong> Database design and PHP backend development (users, products, orders, discounts), front-end design using HTML/CSS and responsive layouts, plus AJAX integration, JavaScript functionalities for dynamic interactivity, session management, and authentication.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Timeline</h2>
+      <ul>
+        <li>Week 1 (Due April 08, 2PM): Base app implementation and initial proposal presentation.</li>
+        <li>Week 3 (Due April 22, 2PM): Complete core enhancements including login system, checkout, and admin dashboard; demo to instructor.</li>
+        <li>Week 4 (Due April 27, EOD): Integrate AJAX filtering, responsive design improvements, and product reviews; begin testing.</li>
+        <li>Week 5 (Final Exam): Finalize discount codes, inventory tracking, and polish overall UI/UX for class demo.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Questions or Risks</h2>
+      <p>
+        Potential challenges include integration complexities betIen AJAX functionality and session-based cart tracking, ensuring robust security for user authentication, and compatibility across various browsers and devices. I plan to address these risks through thorough testing and regular team check-ins to tackle any integration issues as they arise.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
